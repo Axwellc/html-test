@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        box-sizing: border-box;
+      }
+      a {
+        text-decoration: none;
+        display: block;
+      }
+ 
+      header {
+        width: 100%;
+        height: 100px;
+        background-color: #4a4948;
+        position: fixed;
+        opacity: 0.95;
+        /* top: 0; */
+        z-index: 999;
+      }
+
+      .headerfirst {
+        width: 1000px;
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .logo {
+        width: 20%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .logo > img {
+        width: 90px;
+        height: 90px;
+        opacity: 0.7;
+        transition-duration: 0.5s;
+        /* filter: opacity(0.1) drop-shadow(0 0 0 black); */
+      }
+      .logo > img:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .top {
+        width: 60%;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .top > li {
+        width: 100%;
+        padding: 20px 0;
+        position: relative;
+        cursor: pointer;
+        list-style: none;
+        transition-duration: 0.5s;
+      }
+
+      .top > li:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+      }
+
+      .top > li > a {
+        text-align: center;
+        color: #ffffff;
+      }
+
+      main {
+        width: 1200px;
+        margin: auto;
+        position: relative;
+      }
+
+      .img {
+        position: relative;
+        width: 100%;
+        height: 900px;
+        overflow: hidden;
+        background-color: #eeeeee;
+        padding-top: 100px;
+        opacity: 1;
+      }
+
+      .img a > img {
+        height: 100%;
+      }
+
+      .img a> img{height: 100%;}
+      .imgText{
+        position:absolute;
+        top:30%;
+        right: 10%;
+        margin:-10px -70px;
+        background: rgba(158, 151, 151, 0.7);
+        color:#ffffff;
+        padding:16px 100px;
+        font-weight: bold;
+        border-radius: 1pc;
+        transition-duration: 0.5s;
+      }
+      .imgText:hover{
+        background-color: whitesmoke;
+        color: black;
+      }
+
+      
+
+      .contents {
+        width: 100%;
+        height: 200px;
+        padding: 0;
+        margin: 25px 0;
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .contents div {
+        width: 34%;
+        
+      }
+      .contents > div:nth-of-type(2) {
+        margin: 0 10px;
+      }
+
+      .contents h4 {
+        width: 30%;
+        padding: 6px 10px;
+        background: rgb(187, 183, 183);
+        color: #ffffff;
+        font-weight: bold;
+        text-align: center;
+        cursor: pointer;
+        transition-duration: 0.5s;
+      }
+
+      .contents h4:hover {
+        background: #888888;
+      }
+
+      .contents ul {
+        height: 167px;
+        background: #ffffff;
+        border: 1px solid #dddddd;
+        box-sizing: border-box;
+        font-size: 12px;
+        line-height: 40px;
+        
+      }
+
+      .notice li {
+        padding: 0 10px;
+        transition-duration: 0.5s;
+      }
+      .notice li:nth-child(even) {
+        background: #eeeeee;
+      }
+      .notice li:hover {
+        background: rgb(187, 183, 183);
+      }
+      .notice li span {
+        float: right;
+      }
+      .gallery > ul,
+      .gallery > ul > li,
+      .gallery > ul > li > a {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+
+      .gallery img {
+        margin-left: 10px;
+        margin-right: 11px;
+        width: 95%;
+      }
+
+      .img > img {
+        height: 10px;
+        width: 10px;
+      }
+
+      .direct{
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: url(./img/banner.jpg) center;
+        
+      }
+
+     
+      .direct > a {
+        width: 50%;
+        padding: 14px 0;
+        text-align: center;
+        font-weight: bold;
+        color: #ffffff;
+        background-color: #888888;
+        transition-duration: 0.5s;
+      }
+
+      .direct > a:hover{
+        background-color: rgb(187, 183, 183);
+      }
+
+      footer {
+        width: 100%;
+        height: 150px;
+        background-color: #424141;
+      }
+
+      .footerWrap {
+        width: 1200px;
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      footer div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .image {
+        width: 150px;
+        height: 130px;
+      }
+
+      .btn {
+        margin: 5px 10px;
+        width: 20px;
+        height: 60px;
+        border: 0;
+        border-radius: 1pc;
+        transition-duration: 0.5s;
+        color: white;
+        background-color: rgb(187, 183, 183);
+      }
+
+      .btn:hover{
+        background-color: #888888;
+      }
+
+      .subpic{
+        position: relative;
+      }
+
+      .imtext{
+        position: absolute;
+        top: 90px;
+        left: 20px;
+        z-index: 1;
+        color: whitesmoke;
+        font-size: 18px;
+        width: 120px;
+        font-weight: bold;
+      }
+
+     
+      .font-awesome-icon > a{
+        font-size: xxx-large;
+        color: rgb(187, 183, 183);
+      }
+
+      .text{
+        color: rgb(187, 183, 183); 
+      }
+
+      body{
+        background-color: #eeeeee;
+      }
+
+      .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 100px;
+        margin-bottom: 50px;
+        background-color: white;
+        border-radius: 30% ;
+      }
+
+      .maintitle{
+        margin-bottom: 30px;
+        font-size: 25px;
+      }
+
+      .subtitle{
+        margin-bottom: 30px;
+      }
+
+      .art{
+        display: flex;
+      }
+
+      .art > li{
+        padding: 35px;
+        
+      }
+
+      .art2{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+      }
+
+      .scale-box{
+        background-color: yellow;
+        transition-duration: 0.6s;
+      }
+
+      .scale-box:hover{
+        transform: scale(1.4, 1.4);
+      }
+
+      .scale-box2{
+        background-color: yellow;
+        transition-duration: 0.6s;
+      }
+
+      .scale-box2:hover{
+        transform: scale(1.4, 1.4);
+      }
+
+      .scale-box3{
+        background-color: yellow;
+        transition-duration: 0.6s;
+      }
+
+      .scale-box3:hover{
+        transform: scale(1.4, 1.4);
+      }
+
+      .maintitle1{
+        background-color:  rgb(187, 183, 183);
+        color: white;
+        width: 200px;
+        height: 60px;
+        text-align: center;
+      }
+
+      .icon{
+        color: rgb(187, 183, 183);
+        transition-duration: 0.5s;
+        
+      }
+
+      .icon:hover{
+        color: rgb(243, 243, 68);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="headerfirst">
+        <a class="logo" href="./index.html">
+          <img src="./img/abstract-457345_1280.png" alt="로고" />
+        </a>
+        <ul class="top">
+          <li>
+            <a href="./index.html">장르별</a>
+          </li>
+          <li>
+            <a href="./index.html">미술관</a>
+          </li>
+          <li>
+            <a href="./index.html">공지사항</a>
+          </li>
+          <li>
+            <a href="./index.html">갤러리</a>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="img">
+        <div class="supbic">
+          <a href="./index.html"
+          ><img src="./img/bust-5524961_1280.jpg"/><span
+            class="imgText"
+            >베스트 작품</span>
+        </div>
+        
+          
+        </a>
+        <!-- <a href="./웹사이트구현.html"
+          ><img src="./img/exhibition-1659447_1280.jpg" alt="미술관3"
+        /></a> -->
+      </div>
+
+      <div class="contents">
+        <div class="notice">
+          <h4>공지사항</h4>
+          <ul>
+            <li>미술작품 공지사항1 <span>2025.12.25</span></li>
+            <li>미술작품 공지사항2<span>2025.12.25</span></li>
+            <li>미술작품 공지사항3<span>2025.12.25</span></li>
+            <li>미술작품 공지사항4<span>2025.12.25</span></li>            
+
+          </ul>
+        </div>
+
+        <div class="gallery">
+          <h4>갤러리</h4>
+          <ul>
+            <li>
+              <!-- 이미지 박스안에 넣기 -->
+              <a href="#"><img src="./img/icon1.jpg" alt="사진1" /></a>
+            </li>
+            <li>
+              <a href="#"
+                ><img
+                  class="image"
+                  src="./img/exhibition-1659447_1280.jpg"
+                  alt="사진1"
+              /></a>
+            </li>
+            <button class="btn">더보기</button>
+          </ul>
+        </div>
+
+        <div class="direct">
+          <a href="#">바로가기</a>
+        </div>
+        <!-- <div class="notice">
+          <h4>작품소개</h4>
+          <ul>
+            <li>미술작품 공지사항1 <span>2025.12.25</span></li>
+            <li>미술작품 공지사항2<span>2025.12.25</span></li>
+            <li>미술작품 공지사항3<span>2025.12.25</span></li>
+          </ul>
+        </div> -->
+      </div>
+
+      <div class="container">
+        <div class="maintitle">
+          <div class="maintitle1"><h2>작품</h2></div>
+        </div>
+        <div class="icon"><i class="fa-solid fa-web-awesome"></i></div>
+        <div class="subtitle"> 인기작을 한눈에 볼 수 있습니다</div>
+        <ul class="art">
+          <li>
+            <div class="art1">
+              <img class="scale-box" src="./img/art1.jpg" alt="1번">
+              <h5>Woman with a Parasol</h5>
+            </div>
+            
+          </li>
+          <li class="art2">                   
+            <div>
+              <img class="scale-box2" src="./img/art2.jpg" alt="2번" width="220">
+              <h4>별유천지</h4>
+            </div>
+          </li>
+          <li class="art3">
+            <div>
+              <img class="scale-box3" src="./img/art3.jpg" alt="3번" width="250">
+              <h4>Elysium</h4>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+    </main>
+
+    <footer>
+      <div class="footerWrap">
+        <div><img class="sub" src="./img/logo.png" alt="로고"></div>
+        
+        <div class="text">COPYRIGHT</div>
+
+        <div class="font-awesome-icon">
+          
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-google"></i></a>
+        </div>
+        
+      </div>
+    </footer>
+  </body>
+</html>
